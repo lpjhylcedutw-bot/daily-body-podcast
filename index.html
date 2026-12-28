@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>每日身體運動引導 Podcast</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --text: #2c2a26;
+      --muted: #6e6a61;
+      --accent: #3d6b58;
+      --border: #e5e0d5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { margin-bottom: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.6rem; color: var(--accent); }
+    header p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    .search-row { margin-bottom: 1.1rem; }
+    .search-row input {
+      width: 100%; padding: 0.6rem 1rem; font-size: 1rem;
+      border: 1px solid var(--border); border-radius: 999px;
+      background: var(--card); color: var(--text);
+    }
+    .search-row input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+    .no-result { color: var(--muted); padding: 0.8rem 0.2rem; }
+    .episode {
+      position: relative;
+      display: flex; align-items: center; gap: 0.9rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.6rem 0.9rem;
+      margin-bottom: 0.6rem;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+    }
+    .thumb {
+      flex: none; width: 118px; aspect-ratio: 1200 / 630;
+      object-fit: cover; border-radius: 8px; background: #e9e6dd; display: block;
+    }
+    .ep-body { min-width: 0; flex: 1; }
+    .ep-title {
+      margin: 0; font-size: 1.02rem; line-height: 1.4;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .ep-title a { color: inherit; text-decoration: none; }
+    .ep-title a::after { content: ""; position: absolute; inset: 0; }
+    .ep-sub {
+      margin: 0.15rem 0 0; font-size: 0.83rem; color: var(--muted);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .chev { flex: none; color: var(--muted); font-size: 1.4rem; line-height: 1; }
+    @media (max-width: 480px) { .thumb { width: 92px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>每日身體運動引導 Podcast</h1>
+      <p>by Rich</p>
+    </header>
+    <div class="search-row">
+      <input id="search" type="search" placeholder="搜尋主題、歌名、歌手或日期…" aria-label="搜尋集數">
+    </div>
+    <section aria-label="集數列表">
+      <article class="episode" data-search="2026-12-29 胸椎開展與上肢伸展 知足 五月天">
+        <img class="thumb" src="episodes/2026-12-29_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-29.html">胸椎開展與上肢伸展</a></h2>
+          <p class="ep-sub">2026-12-29 · 4分31秒 · ♪ 知足 — 五月天</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-28 站姿重心轉移與下肢暖身 痴心絕對 李聖傑">
+        <img class="thumb" src="episodes/2026-12-28_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-28.html">站姿重心轉移與下肢暖身</a></h2>
+          <p class="ep-sub">2026-12-28 · 4分18秒 · ♪ 痴心絕對 — 李聖傑</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-27 肩頸溫柔畫圓放鬆 今天也不算太糟 生活樂曲 Life Songs">
+        <img class="thumb" src="episodes/2026-12-27_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-27.html">肩頸溫柔畫圓放鬆</a></h2>
+          <p class="ep-sub">2026-12-27 · 3分50秒 · ♪ 今天也不算太糟 — 生活樂曲 Life Songs</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-26 上背擴張與擁抱式放鬆 紅豆 王菲">
+        <img class="thumb" src="episodes/2026-12-26_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-26.html">上背擴張與擁抱式放鬆</a></h2>
+          <p class="ep-sub">2026-12-26 · 4分20秒 · ♪ 紅豆 — 王菲</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-25 全身輕敲喚醒與舒緩收束 小幸運 田馥甄">
+        <img class="thumb" src="episodes/2026-12-25_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-25.html">全身輕敲喚醒與舒緩收束</a></h2>
+          <p class="ep-sub">2026-12-25 · 4分26秒 · ♪ 小幸運 — 田馥甄</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-24 眼周放鬆與頭頸微動覺察 雪落下的聲音 李千娜">
+        <img class="thumb" src="episodes/2026-12-24_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-24.html">眼周放鬆與頭頸微動覺察</a></h2>
+          <p class="ep-sub">2026-12-24 · 4分25秒 · ♪ 雪落下的聲音 — 李千娜</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-23 腳踝畫圓與下肢循環伸展 愛我別走 張震嶽">
+        <img class="thumb" src="episodes/2026-12-23_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-23.html">腳踝畫圓與下肢循環伸展</a></h2>
+          <p class="ep-sub">2026-12-23 · 4分42秒 · ♪ 愛我別走 — 張震嶽</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-22 清晨慢速伸展與關節喚醒 勇氣 梁靜茹">
+        <img class="thumb" src="episodes/2026-12-22_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-22.html">清晨慢速伸展與關節喚醒</a></h2>
+          <p class="ep-sub">2026-12-22 · 4分11秒 · ♪ 勇氣 — 梁靜茹</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-21 側腰波浪與肋骨呼吸空間 淚海 許茹芸">
+        <img class="thumb" src="episodes/2026-12-21_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-21.html">側腰波浪與肋骨呼吸空間</a></h2>
+          <p class="ep-sub">2026-12-21 · 5分00秒 · ♪ 淚海 — 許茹芸</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-20 手臂擺動與肩胛釋放操 刻在我心底的名字 蔡依林x田馥甄">
+        <img class="thumb" src="episodes/2026-12-20_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-20.html">手臂擺動與肩胛釋放操</a></h2>
+          <p class="ep-sub">2026-12-20 · 5分12秒 · ♪ 刻在我心底的名字 — 蔡依林x田馥甄</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+      <article class="episode" data-search="2026-12-19 核心微啟動與穩定站坐練習 修煉愛情 蔡依林x林俊傑">
+        <img class="thumb" src="episodes/2026-12-19_cover.svg" alt="" loading="lazy">
+        <div class="ep-body">
+          <h2 class="ep-title"><a href="episodes/2026-12-19.html">核心微啟動與穩定站坐練習</a></h2>
+          <p class="ep-sub">2026-12-19 · 4分54秒 · ♪ 修煉愛情 — 蔡依林x林俊傑</p>
+        </div>
+        <span class="chev" aria-hidden="true">&#8250;</span>
+      </article>
+    </section>
+    <p class="no-result" id="noResult" hidden>找不到符合的集數。</p>
+  </main>
+  <script>
+    const input = document.getElementById("search");
+    const cards = Array.from(document.querySelectorAll("article.episode"));
+    const noResult = document.getElementById("noResult");
+    input.addEventListener("input", () => {
+      const q = input.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach((card) => {
+        const hit = !q || (card.dataset.search || "").toLowerCase().includes(q);
+        card.style.display = hit ? "" : "none";
+        if (hit) visible += 1;
+      });
+      noResult.hidden = visible !== 0;
+    });
+  </script>
+</body>
+</html>

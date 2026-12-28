@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6b3d4e"/>
+      <stop offset="1" stop-color="#a87b8d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="90" r="180" fill="#f4ecef" opacity="0.25"/>
+  <circle cx="1120" cy="520" r="140" fill="#f4ecef" opacity="0.18"/>
+  <circle cx="120" cy="560" r="90" fill="#f4ecef" opacity="0.15"/>
+  <text x="80" y="120" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="34" fill="#f4ecef" letter-spacing="4">每日身體運動引導 Podcast</text>
+  <text x="1010" y="330" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="150" fill="#f4ecef" opacity="0.55">&#9834;</text>
+  <text y="261" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="66" font-weight="700" fill="#ffffff">
+    <tspan x="80" dy="0">上背擴張與擁抱式</tspan>
+    <tspan x="80" dy="78">放鬆</tspan>
+  </text>
+  <text x="80" y="540" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="36" fill="#f4ecef">2026-12-26</text>
+  <text x="80" y="585" font-family="'Noto Sans TC','Microsoft JhengHei',sans-serif" font-size="26" fill="#f4ecef" opacity="0.85">by Rich</text>
+</svg>

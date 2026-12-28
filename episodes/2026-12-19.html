@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>核心微啟動與穩定站坐練習｜每日身體運動引導 Podcast</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #ffffff;
+      --text: #2c2a26;
+      --muted: #6e6a61;
+      --accent: #3d6b58;
+      --border: #e5e0d5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { margin-bottom: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.6rem; color: var(--accent); }
+    header p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+    .back { color: var(--accent); text-decoration: none; font-size: 0.95rem; }
+    .cover { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; border-radius: 14px; display: block; background: #e9e6dd; }
+    .ep-date {
+      display: inline-block; margin-top: 1.1rem;
+      font-size: 0.85rem; font-weight: 600; color: var(--accent);
+      background: #eaf1ed; padding: 0.15rem 0.55rem; border-radius: 999px;
+    }
+    h1.ep-title { color: var(--text); font-size: 1.45rem; margin: 0.5rem 0 0; }
+    .meta { margin: 0.35rem 0 0; font-size: 0.88rem; color: var(--muted); }
+    .music { margin: 0.5rem 0 0; font-size: 1rem; color: var(--accent); font-weight: 600; }
+    .yt { color: var(--accent); font-weight: 500; }
+    .focus { margin: 0.6rem 0 0; font-size: 0.98rem; }
+    audio { width: 100%; margin-top: 1rem; }
+    .speed-row { margin-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+    .speed-label { font-size: 0.85rem; color: var(--muted); }
+    .speed-row button {
+      border: 1px solid var(--border); background: #ffffff; color: var(--text);
+      border-radius: 999px; padding: 0.2rem 0.75rem; font-size: 0.85rem; cursor: pointer;
+    }
+    .speed-row button.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+    .subtitle-box {
+      margin: 0.8rem 0 0; height: 4.6em; overflow: hidden;
+      font-size: 1.3rem; color: var(--accent); font-weight: 500; line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p><a class="back" href="../index.html">&#8592; 回集數目錄</a></p>
+    <img class="cover" src="2026-12-19_cover.svg" alt="核心微啟動與穩定站坐練習">
+    <time class="ep-date">2026-12-19</time>
+    <h1 class="ep-title">核心微啟動與穩定站坐練習</h1>
+    <p class="meta">2026-12-19（補發） · 4分54秒 · 雲哲 (zh-TW-YunJheNeural)</p>
+    <p class="music">♪ 修煉愛情 — 蔡依林x林俊傑 · <a class="yt" href="https://www.youtube.com/results?search_query=%E8%94%A1%E4%BE%9D%E6%9E%97x%E6%9E%97%E4%BF%8A%E5%82%91+%E4%BF%AE%E7%85%89%E6%84%9B%E6%83%85" target="_blank" rel="noopener">&#9654; YouTube 搜尋原曲</a></p>
+    <p class="focus">透過溫和的軀幹拉長與腹部輕收，建立不費力的日常好體態</p>
+    <audio controls preload="metadata">
+      <source src="2026-12-19_核心微啟動與穩定站坐練習.mp3" type="audio/mpeg">
+          <track kind="subtitles" srclang="zh-Hant" label="口白字幕" src="2026-12-19_核心微啟動與穩定站坐練習.vtt" default>
+    </audio>
+    <div class="speed-row" role="group" aria-label="播放速度">
+      <span class="speed-label">速度</span>
+      <button type="button" data-rate="0.8">0.8</button>
+      <button type="button" data-rate="0.9">0.9</button>
+      <button type="button" data-rate="1" class="active">原速</button>
+      <button type="button" data-rate="1.25">1.25</button>
+      <button type="button" data-rate="1.5">1.5</button>
+    </div>
+    <p class="subtitle-box" aria-live="polite"></p>
+  </main>
+  <script>
+    const audio = document.querySelector("audio");
+    const box = document.querySelector(".subtitle-box");
+    if (audio && audio.textTracks && audio.textTracks.length > 0) {
+      const track = audio.textTracks[0];
+      track.mode = "hidden";
+      track.addEventListener("cuechange", () => {
+        const active = track.activeCues && track.activeCues.length > 0 ? track.activeCues[0].text : "";
+        if (box) box.textContent = active;
+      });
+    }
+    document.querySelectorAll(".speed-row button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        if (audio) audio.playbackRate = parseFloat(btn.dataset.rate);
+        document.querySelectorAll(".speed-row button").forEach((b) => b.classList.toggle("active", b === btn));
+      });
+    });
+  </script>
+</body>
+</html>
