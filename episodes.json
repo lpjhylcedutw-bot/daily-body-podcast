@@ -1,5 +1,22 @@
 [
   {
+    "date": "2027-01-02",
+    "theme": "輕律動踏步與全身暖流",
+    "duration_sec": 282.83,
+    "voice": "雲哲 (zh-TW-YunJheNeural)",
+    "mp3_file": "2027-01-02_輕律動踏步與全身暖流.mp3",
+    "vtt_file": "2027-01-02_輕律動踏步與全身暖流.vtt",
+    "vtt_cues": 11,
+    "song_title": "一路上有你",
+    "song_artist": "張學友",
+    "youtube_url": "https://www.youtube.com/results?search_query=%E5%BC%B5%E5%AD%B8%E5%8F%8B+%E4%B8%80%E8%B7%AF%E4%B8%8A%E6%9C%89%E4%BD%A0",
+    "youtube_search": true,
+    "focus": "配合音樂拍子輕鬆踏步與擺手，讓全身循環自然活絡起來",
+    "published_at": "2027-01-02 00:29",
+    "cover_file": "2027-01-02_cover.svg",
+    "page_file": "2027-01-02.html"
+  },
+  {
     "date": "2027-01-01",
     "theme": "手腕手掌與前臂流動",
     "duration_sec": 270.61,
